@@ -105,7 +105,7 @@ Indicateurs de niveau d’histamine (selon design choisi)
 
 📸 Capture de la recherche :
 
-<img src="atelier/recherche.jpeg" width="300"/>
+<img src="atelier/reherche.jpeg" width="300"/>
 
 
 🛠️ Stack technique
